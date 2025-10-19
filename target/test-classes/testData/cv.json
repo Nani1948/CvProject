@@ -1,0 +1,28 @@
+{ 
+ "name":"Rani Lelavathi",
+ "title":"Software QA Engineer",
+ "age":25,
+ "email":"rani123@gmail.com",
+ "phone":"+919323982322",
+ "address":"123 Kormananalga,Bangalore,India",
+ "summary":"QA Enginner with 5+ years of experience in automation and manual testing",
+ "skills":[ "Java","Selenium","TestNG","Rest Assured","Maven"],
+ "experience":[
+ { 
+    "company":"ANC Tech",
+    "role":"QA Engineer",
+    "duration":"2018-2022",
+     "responsibilities": [
+        "Executed manual test cases for web applications",
+        "Reported and tracked defects in JIRA"
+      ]
+ }],
+ "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "institution": "Some University",
+      "year": 2017
+    }
+  ],
+  "certifications": ["ISTQB Foundation Level", "Java Programming Certification"]
+}
